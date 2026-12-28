@@ -1,27 +1,67 @@
-# Nitesh Rai — Portfolio V2
+Nitesh Rai — Personal Portfolio
 
-A dependency-light, responsive static portfolio designed for GitHub Pages.
+Engineer who chose product.
 
-## Files
-- `index.html` — page structure and content
-- `styles.css` — responsive visual system
-- `script.js` — lightweight interactions
+I'm Nitesh Rai, a Product Manager with a background in Computer Science and experience building products across workforce technology, financial services, embedded insurance and applied AI.
 
-## Current contact details
-- Email: `niteshrai00067@gmail.com`
-- Résumé link: `https://niteshrai0.github.io/portfolio/` (temporary; replace when the new résumé URL is ready)
+This repository contains the source code for my personal portfolio — a collection of the work I've been part of, the systems I've helped build, the problems I've explored and the lessons I've gathered along the way.
 
-## QA status
-- HTML parsed successfully; duplicate IDs and broken in-page anchors checked.
-- JavaScript syntax checked with Node.js.
-- Contact details, temporary résumé URL, navigation targets, and interactive control references checked.
-- Mobile navigation, keyboard focus visibility, skip link, and reduced-motion support included.
-- Browser-based visual QA could not be completed in the build environment; review the deployed page at desktop, tablet, and narrow mobile widths before treating it as production-verified.
+Rather than being a conventional résumé on the web, this portfolio is an attempt to document how I think, how I've grown and what I find worth building.
 
-## Publish
-1. Copy the four files into the root of the GitHub Pages repository (or the configured publishing folder).
-2. Commit and push the changes.
-3. Open the published site on desktop and mobile and verify the external links.
+What's inside
 
-## Editorial and disclosure note
-The site distinguishes personal contribution from product or business scale where possible. Before publishing, review commercially sensitive metrics and confirm that they are approved for public disclosure. The résumé link is intentionally temporary and should be updated when the final URL is available.
+The portfolio brings together five parts of my journey:
+
+Introduction: My background, perspective and approach to product building.
+
+Awign: My experience working on workforce technology and configurable operations platforms.
+
+Riskcovry: My work across embedded insurance, API-first financial infrastructure, integrations and AI-enabled decision support.
+
+Career Arc: The progression from engineering and technology towards product, systems and business thinking.
+
+Beyond the Roadmap: My interests beyond formal roles — community, AI exploration, writing and independent building.
+
+It also includes a section on the lessons and beliefs that have developed through these experiences.
+
+Built with
+
+HTML5
+
+CSS3
+
+Vanilla JavaScript
+
+The portfolio is intentionally built with a lightweight frontend stack, without relying on a heavy framework.
+
+Run locally
+
+Clone the repository:
+
+git clone https://github.com/YOUR_GITHUB_USERNAME/nitesh-rai-portfolio.git
+
+Move into the project directory:
+
+cd nitesh-rai-portfolio
+
+Open index.html in your browser.
+
+Alternatively, use a local development server such as the VS Code Live Server extension.
+
+Connect
+
+Portfolio: [Add your live portfolio URL]
+
+LinkedIn: https://www.linkedin.com/in/rainitesh0/
+
+Email: niteshrai00067@gmail.com
+
+Writing: https://niteshrai0.substack.com/
+
+A note
+
+This portfolio is a work in progress, much like the thinking behind it.
+
+I believe good products come from understanding people and systems, questioning assumptions, taking responsibility and staying curious. This is my attempt to document that journey — not just the outcomes, but some of the thinking behind them.
+
+Thanks for stopping by.
