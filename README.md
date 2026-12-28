@@ -1,67 +1,51 @@
-Nitesh Rai — Personal Portfolio
+# Hi there 👋
 
-Engineer who chose product.
+I'm Nitesh Rai, and this is my digital portfolio.
 
-I'm Nitesh Rai, a Product Manager with a background in Computer Science and experience building products across workforce technology, financial services, embedded insurance and applied AI.
+This repository hosts the source code for my personal portfolio — a digital home for my work, ideas, experiments, and learnings.
 
-This repository contains the source code for my personal portfolio — a collection of the work I've been part of, the systems I've helped build, the problems I've explored and the lessons I've gathered along the way.
+🌐 Live Website: niteshrai0.github.io/portfolio
 
-Rather than being a conventional résumé on the web, this portfolio is an attempt to document how I think, how I've grown and what I find worth building.
+## About
 
-What's inside
+I'm a Product Manager with experience building API-first platforms, embedded insurance products, and AI-enabled systems.
 
-The portfolio brings together five parts of my journey:
+This website is more than a collection of professional achievements. It's an evolving record of how I think, what I build, what I explore, and what I learn across Product, Technology, AI, Business, and Financial Systems.
 
-Introduction: My background, perspective and approach to product building.
+## What You'll Find
 
-Awign: My experience working on workforce technology and configurable operations platforms.
+- Product case studies and experiences
 
-Riskcovry: My work across embedded insurance, API-first financial infrastructure, integrations and AI-enabled decision support.
+- Platform architecture and systems thinking
 
-Career Arc: The progression from engineering and technology towards product, systems and business thinking.
+- BFSI and financial infrastructure
 
-Beyond the Roadmap: My interests beyond formal roles — community, AI exploration, writing and independent building.
+- AI product explorations and learnings
 
-It also includes a section on the lessons and beliefs that have developed through these experiences.
+- Essays, research notes, and writing
 
-Built with
+- Experiments and independent projects
 
-HTML5
+- Ideas worth exploring and revisiting
 
-CSS3
+## Philosophy
 
-Vanilla JavaScript
+Build products. Study systems. Share ideas worth revisiting.
 
-The portfolio is intentionally built with a lightweight frontend stack, without relying on a heavy framework.
+I believe the internet needs fewer opinions and more thoughtful exploration. This portfolio is my small attempt to contribute to that.
 
-Run locally
+## Current Status
 
-Clone the repository:
+Version 0.1 — A work in progress.
 
-git clone https://github.com/YOUR_GITHUB_USERNAME/nitesh-rai-portfolio.git
+*Like every good product, this website will continue to evolve as I learn, build, experiment, and grow.*
 
-Move into the project directory:
+## Connect
 
-cd nitesh-rai-portfolio
+Portfolio: niteshrai0.github.io/portfolio
 
-Open index.html in your browser.
-
-Alternatively, use a local development server such as the VS Code Live Server extension.
-
-Connect
-
-Portfolio: [Add your live portfolio URL]
-
-LinkedIn: https://www.linkedin.com/in/rainitesh0/
+LinkedIn: linkedin.com/in/rainitesh0
 
 Email: niteshrai00067@gmail.com
 
-Writing: https://niteshrai0.substack.com/
-
-A note
-
-This portfolio is a work in progress, much like the thinking behind it.
-
-I believe good products come from understanding people and systems, questioning assumptions, taking responsibility and staying curious. This is my attempt to document that journey — not just the outcomes, but some of the thinking behind them.
-
-Thanks for stopping by.
+Built with intent. Updated as the work evolves.
