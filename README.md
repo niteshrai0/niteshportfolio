@@ -44,7 +44,7 @@ Version 1.0 — A work in progress.
 
 **Portfolio:** https://niteshrai0.github.io/niteshportfolio/
 
-**LinkedIn:** linkedin.com/in/rainitesh0
+**LinkedIn:** www.linkedin.com/in/rainitesh0
 
 Email: niteshrai00067@gmail.com
 
