@@ -4,7 +4,7 @@ I'm **Nitesh Rai**, and this is my digital portfolio.
 
 This repository hosts the source code for my personal portfolio — a digital home for my work, ideas, experiments, and learnings.
 
-🌐 **Live Website:** niteshrai0.github.io/portfolio
+🌐 **Live Website:** https://niteshrai0.github.io/niteshportfolio/
 
 ## About
 
@@ -36,13 +36,13 @@ I believe the internet needs fewer opinions and more thoughtful exploration. Thi
 
 ## Current Status
 
-Version 0.1 — A work in progress.
+Version 1.0 — A work in progress.
 
 *Like every good product, this website will continue to evolve as I learn, build, experiment, and grow.*
 
 ## Connect
 
-**Portfolio:** niteshrai0.github.io/portfolio
+**Portfolio:** https://niteshrai0.github.io/niteshportfolio/
 
 **LinkedIn:** linkedin.com/in/rainitesh0
 
